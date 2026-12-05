@@ -18,3 +18,6 @@ ChatGPT Image *.png
 claude-seo-main
 *-audit
 .claude
+
+# fixtures temporarias dos testes do blog nunca entram na imagem
+src/content/blog/e2e-*.json

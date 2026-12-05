@@ -48,3 +48,6 @@ next-env.d.ts
 # claude-seo plugin (local source) and its audit output
 /claude-seo-main/
 /*-audit/
+
+# fixtures temporarias dos testes Playwright do blog (criadas e removidas pelos specs)
+/src/content/blog/e2e-*.json
