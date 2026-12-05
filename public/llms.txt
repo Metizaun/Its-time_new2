@@ -19,6 +19,7 @@ Nome da marca: "Its Time" (o produto é o "Its Time CRM").
 - [IA de atendimento para óticas: guia completo](https://itstime.pro/blog/ia-de-atendimento-para-oticas): o que a IA resolve na ótica, do preço ao orçamento, fora do horário, em vários canais e lojas, e o que medir toda semana
 - [Black Friday para óticas: oferta, atendimento e retomada](https://itstime.pro/blog/black-friday-para-oticas): o que medir, como montar a oferta pelo estoque, o que a equipe pode prometer e como retomar orçamentos
 - [Follow-up comercial: orçamento parado não é processo](https://itstime.pro/blog/follow-up-comercial-orcamento-parado-nao-e-processo): como transformar o follow-up de orçamentos em regra, com lembrete em 2 horas e reforço em 4
+- [Como reduzir faltas na clínica](https://itstime.pro/blog/como-reduzir-faltas-na-clinica): por que o lembrete que só avisa muda pouco as faltas e como montar a rotina de confirmação e remarcação pelo WhatsApp, com estudos
 - [Agendamento com IA](https://itstime.pro/blog/agendamento-com-ia): como levar o cliente da intenção ao horário marcado sem sair da conversa
 - [Como conduzir uma conversa do primeiro contato ao encaminhamento](https://itstime.pro/blog/como-transformar-conversas-em-vendas): o que registrar no CRM, qual próximo passo oferecer e quando passar o atendimento para a equipe
 

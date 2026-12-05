@@ -1,0 +1,156 @@
+{
+  "slug": "como-reduzir-faltas-na-clinica",
+  "title": "Como reduzir faltas na clínica: o lembrete que pede resposta",
+  "excerpt": "Lembrete que só avisa muda pouco a taxa de faltas. O que funciona é a conversa: pedir a confirmação e oferecer outro horário na hora. Veja o que dizem os estudos e como montar a rotina.",
+  "metaDescription": "Por que o lembrete que só avisa reduz pouco as faltas na clínica e como montar a rotina de confirmação e remarcação pelo WhatsApp, com base em estudos.",
+  "category": "Clínicas",
+  "date": "2026-12-05",
+  "author": "Equipe Its Time",
+  "authorProfile": {
+    "name": "Equipe Its Time",
+    "kind": "Organization",
+    "role": "Conteúdo de produto e operação comercial",
+    "bio": "Conteúdo produzido pela Its Time com apoio de IA, a partir das funcionalidades do produto e das fontes citadas.",
+    "url": "/"
+  },
+  "archetype": "guia-pratico",
+  "tags": ["clinicas", "agendamento", "lembrete", "whatsapp"],
+  "relatedSlugs": ["agendamento-com-ia", "follow-up-comercial-orcamento-parado-nao-e-processo"],
+  "art": "schedule",
+  "takeaway": "A falta cai quando o lembrete vira conversa: o paciente confirma, ou remarca ali mesmo, e a vaga volta para a agenda em vez de ficar vazia.",
+  "editorialNote": "Texto produzido com apoio de IA e revisado pela equipe, a partir das fontes citadas e das funcionalidades do produto. Os estudos foram feitos em serviços públicos e hospitais; servem de referência, não de promessa de resultado para clínicas particulares.",
+  "blocks": [
+    {
+      "type": "text",
+      "id": "o-horario-vazio",
+      "title": "O horário vazio custa duas vezes",
+      "paragraphs": [
+        "Quando um paciente falta, a clínica perde a consulta e perde a chance de ter colocado outra pessoa naquele horário. A recepção só descobre na hora, quando já não dá para chamar ninguém.",
+        "O problema é comum. No Sistema Único de Saúde, o índice médio de faltas citado na literatura é de 25%, e um levantamento de 57.586 agendamentos no Sudeste encontrou 13% ([Medicina, Ribeirão Preto, 2019](https://doi.org/10.11606/issn.2176-7262.v52i1p24-33); [Revista Qualidade HC](https://www.hcrp.usp.br/revistaqualidade/uploads/Artigos/239/239.pdf)). Clínicas particulares têm outra realidade, mas o motivo mais citado se repete: esquecimento e falha de comunicação somam cerca de dois terços das faltas, segundo a revisão citada no estudo de Ribeirão Preto."
+      ]
+    },
+    {
+      "type": "text",
+      "id": "o-que-dizem-os-estudos",
+      "title": "O que os estudos mostram: avisar não é o mesmo que conversar",
+      "paragraphs": [
+        "Uma revisão Cochrane reuniu oito ensaios clínicos sobre lembretes por mensagem no celular. O comparecimento foi de 67,8% sem lembrete, 78,6% com mensagem e 80,3% com ligação ([Cochrane, 2013](https://www.cochrane.org/CD007458)). Ou seja: lembrar ajuda, e a ligação, que é uma conversa, foi um pouco melhor.",
+        "Um ensaio randomizado numa Unidade Básica de Saúde de Ribeirão Preto, com 306 pacientes, deixou a diferença mais clara. Quem recebeu ligação dois dias antes faltou 9,5%. Quem recebeu um SMS que só avisava, sem pedir resposta, faltou 21%. O grupo sem contato faltou 22,8% ([Revista Qualidade HC](https://www.hcrp.usp.br/revistaqualidade/uploads/Artigos/239/239.pdf)).",
+        "A diferença entre a ligação e o SMS não é o canal, é a resposta. Na ligação, o paciente diz se vai, tira a dúvida e, se não puder, já combina outro dia. No SMS de mão única, nada disso acontece."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "O limite da ligação",
+      "text": "Ligar para todos os pacientes da agenda de amanhã toma horas da recepção, e muita gente não atende no horário comercial. Por isso a maioria das clínicas acaba no SMS ou numa mensagem padrão no WhatsApp, que é justamente o formato que menos muda a taxa de faltas.",
+      "tone": "note"
+    },
+    {
+      "type": "steps",
+      "id": "rotina-de-confirmacao",
+      "title": "Uma rotina de confirmação em quatro passos",
+      "items": [
+        {
+          "title": "Envie o lembrete com uma pergunta",
+          "text": "Na véspera ou no dia, com data, horário, profissional, endereço e o preparo, se houver. Termine com uma pergunta simples: “Você confirma a sua presença?”. Lembrete sem pergunta não pede ação."
+        },
+        {
+          "title": "Facilite a resposta",
+          "text": "O paciente deve poder responder com uma palavra ou um áudio. Se ele precisar ligar para a clínica para confirmar ou remarcar, uma parte não vai ligar."
+        },
+        {
+          "title": "Ofereça outro horário na mesma conversa",
+          "text": "Quem não pode ir precisa receber, ali mesmo, os horários livres. Remarcar na hora evita que o paciente suma e devolve a vaga para a agenda enquanto ainda dá para ocupá-la."
+        },
+        {
+          "title": "Acompanhe quem não respondeu",
+          "text": "Sem resposta até um horário combinado, a recepção sabe quem precisa de uma ligação. Ligar só para esses pacientes cabe na rotina; ligar para todos, não."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "whatsapp-oficial",
+      "title": "Como fazer isso no WhatsApp dentro das regras",
+      "paragraphs": [
+        "Lembrete de consulta é uma mensagem de utilidade: avisa de um compromisso que o paciente já marcou. Na API oficial da Meta, ele é enviado como modelo aprovado da categoria utilidade, e não deve misturar promoção: conteúdo promocional muda a categoria da mensagem ([Meta, modelos de mensagem](https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-categorization)).",
+        "Quando o paciente responde, abre-se a janela de atendimento de 24 horas, e a conversa segue normalmente: confirmação, dúvida sobre o preparo ou remarcação. As regras de autorização e descadastro estão no nosso [guia de boas práticas no WhatsApp](/tutoriais/whatsapp-boas-praticas)."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Veja o lembrete que pede resposta funcionando",
+      "text": "Na demonstração mostramos o lembrete, a confirmação e a remarcação acontecendo na mesma conversa, com a agenda da sua clínica.",
+      "label": "Conversar no WhatsApp"
+    },
+    {
+      "type": "text",
+      "id": "como-a-its-time-faz",
+      "title": "Como a Its Time faz",
+      "paragraphs": [
+        "Na Its Time, o lembrete sai antes da consulta com o preparo e pede a confirmação. Se o paciente não puder ir, a IA oferece os horários livres na mesma conversa e a vaga volta para a agenda. Ela entende áudio, e a recepção vê cada confirmação e cada remarcação no CRM, sem precisar ligar para a agenda inteira.",
+        "A agenda pode ser a do Its Time ou a do sistema que a clínica já usa, sincronizada pela [Agenda Universal](/dev/documentacao/agenda). Veja como funciona a jornada completa do paciente em [IA para clínicas](/clinicas)."
+      ]
+    },
+    {
+      "type": "checklist",
+      "id": "checklist-faltas",
+      "title": "Checklist para reduzir faltas",
+      "items": [
+        "Todo agendamento tem telefone com WhatsApp confirmado.",
+        "O lembrete traz data, horário, profissional, endereço e preparo.",
+        "O lembrete termina com uma pergunta de confirmação.",
+        "O paciente pode remarcar na mesma conversa, sem ligar.",
+        "A vaga liberada volta para a agenda na hora.",
+        "A recepção recebe a lista de quem não respondeu, e liga só para esses.",
+        "A taxa de faltas é medida todo mês, para saber se a rotina funciona."
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "duvidas",
+      "title": "Dúvidas sobre lembrete e confirmação",
+      "items": [
+        {
+          "question": "Quanto tempo antes devo mandar o lembrete?",
+          "answer": "No ensaio de Ribeirão Preto, o contato foi feito dois dias antes. O ponto principal é deixar tempo para remarcar e ocupar a vaga: um lembrete na véspera, com pergunta, costuma ser suficiente; consultas longas ou com preparo podem pedir um aviso a mais."
+        },
+        {
+          "question": "Mandar só o lembrete pelo WhatsApp já resolve?",
+          "answer": "Ajuda menos do que parece. No ensaio de Ribeirão Preto, a mensagem que só avisava quase não mudou a taxa de faltas; a ligação, em que o paciente respondia, reduziu bem mais. O que faz diferença é pedir resposta e permitir remarcar."
+        },
+        {
+          "question": "Posso cobrar uma taxa de quem falta?",
+          "answer": "É uma decisão da clínica e precisa estar combinada antes, por escrito. Antes disso, vale reduzir as faltas que vêm de esquecimento e falha de comunicação, que são a maioria."
+        },
+        {
+          "question": "Preciso do WhatsApp oficial para enviar lembretes?",
+          "answer": "Para enviar lembretes automáticos em volume, sim: a API oficial da Meta é o caminho aceito, com modelos aprovados. O [tutorial do WhatsApp oficial](/tutoriais/whatsapp-oficial) mostra como conectar o número da clínica."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Gurol-Urganci I. et al. Mobile phone messaging reminders for attendance at healthcare appointments. Cochrane Database of Systematic Reviews, 2013",
+      "url": "https://www.cochrane.org/CD007458"
+    },
+    {
+      "label": "Lance R. C., Pazin Filho A., Neves F. F. Comparação entre as estratégias de mensagem curta de texto e ligação telefônica na redução do absenteísmo ambulatorial. Revista Qualidade HC, HCFMRP-USP",
+      "url": "https://www.hcrp.usp.br/revistaqualidade/uploads/Artigos/239/239.pdf"
+    },
+    {
+      "label": "Mazza T. O. et al. Fatores do absenteísmo em primeira consulta num ambulatório de oncologia em um Hospital Universitário. Medicina (Ribeirão Preto), 2019;52(1):24-33",
+      "url": "https://doi.org/10.11606/issn.2176-7262.v52i1p24-33"
+    },
+    {
+      "label": "Meta: categorização de modelos de mensagem do WhatsApp",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-categorization"
+    }
+  ],
+  "finalCta": {
+    "title": "Menos horários vazios na sua agenda",
+    "text": "Mostramos como o lembrete, a confirmação e a remarcação funcionariam com a agenda e os procedimentos da sua clínica.",
+    "label": "Agendar demonstração para minha clínica"
+  }
+}
