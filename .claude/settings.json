@@ -1,0 +1,22 @@
+{
+  "extraKnownMarketplaces": {
+    "agricidaniel-claude-seo": {
+      "source": { "source": "github", "repo": "AgriciDaniel/claude-seo" }
+    },
+    "squirrelscan": {
+      "source": { "source": "github", "repo": "squirrelscan/skills" }
+    },
+    "marketingskills": {
+      "source": { "source": "github", "repo": "coreyhaines31/marketingskills" }
+    },
+    "seranking": {
+      "source": { "source": "github", "repo": "seranking/seo-skills" }
+    }
+  },
+  "enabledPlugins": {
+    "claude-seo@agricidaniel-claude-seo": true,
+    "squirrelscan@squirrelscan": true,
+    "marketing-skills@marketingskills": true,
+    "seo-skills@seranking": true
+  }
+}
