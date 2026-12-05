@@ -320,7 +320,7 @@ function Bubble({
     body = (
       <>
         <div className="cj-media cj-photo" data-scanning={scanning}>
-          <Image src={photos.before} alt="Selfie da cliente" fill sizes="190px" unoptimized />
+          <Image src={photos.before} alt="Selfie da cliente" fill sizes="190px" />
           <span className="cj-scan" aria-hidden="true" />
         </div>
         {caption}
@@ -337,7 +337,7 @@ function Bubble({
     body = (
       <>
         <div className="cj-media cj-product">
-          <Image src={photos.frame} alt="Armação gatinho rose gold" width={1000} height={367} sizes="220px" unoptimized />
+          <Image src={photos.frame} alt="Armação gatinho rose gold" width={1000} height={367} sizes="220px" />
         </div>
         {caption}
       </>
@@ -347,8 +347,8 @@ function Bubble({
     body = (
       <>
         <div className="cj-media cj-tryon">
-          <Image className="cj-tryon-before" src={photos.before} alt="" fill sizes="190px" unoptimized />
-          <Image className="cj-tryon-after" src={photos.after} alt="Cliente com a armação" fill sizes="190px" unoptimized />
+          <Image className="cj-tryon-before" src={photos.before} alt="" fill sizes="190px" />
+          <Image className="cj-tryon-after" src={photos.after} alt="Cliente com a armação" fill sizes="190px" />
           <span className="cj-wipe" aria-hidden="true" />
         </div>
         {caption}
