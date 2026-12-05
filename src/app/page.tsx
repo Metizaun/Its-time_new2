@@ -5,6 +5,9 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { JsonLd, softwareApplication } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
+  title: "IA de atendimento e CRM no WhatsApp para clínicas e óticas | Its Time",
+  description:
+    "A IA da Its Time atende no WhatsApp, Instagram e site a qualquer hora, marca horários, retoma orçamentos e passa para a equipe com o histórico no CRM.",
   alternates: { canonical: "/" },
 };
 

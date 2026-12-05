@@ -460,6 +460,20 @@ a {
   line-height: 1.48;
 }
 
+/* Links inside the hero sentence read as part of it: same color, underline on hover. */
+.hero-subtitle a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.2s ease;
+}
+
+.hero-subtitle a:hover,
+.hero-subtitle a:focus-visible {
+  text-decoration-color: currentColor;
+}
+
 .hero-actions {
   display: flex;
   align-items: center;

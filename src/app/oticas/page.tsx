@@ -247,9 +247,12 @@ export default function OpticsPage() {
           <h2 id="otc-final-title">
             Veja a IA atendendo <span>a sua ótica.</span>
           </h2>
-          <p>Conte quantas lojas você tem e o que quer resolver primeiro. A conversa já começa com a mensagem escrita.</p>
+          <p>
+            Conte quantas lojas você tem e o que quer resolver primeiro. O valor depende do número de lojas e do volume
+            de atendimento e é apresentado na demonstração. A conversa já começa com a mensagem escrita.
+          </p>
           <a className="otc-cta otc-cta--light" {...cta}>
-            Agendar demonstração
+            Agendar demo para minha ótica
             <ArrowUpRight size={18} strokeWidth={2.2} aria-hidden="true" />
           </a>
         </section>

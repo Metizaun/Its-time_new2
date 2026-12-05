@@ -18,7 +18,7 @@ export const opticsSolution: Solution = {
   kicker: "PARA ÓTICAS",
   title: "IA de atendimento e CRM para óticas",
   lede:
-    "A IA atende no WhatsApp, no site, no Instagram e no Messenger, a qualquer hora. Lê a receita, indica a armação pelo formato do rosto, monta o orçamento com a sua tabela, marca a visita e retoma quem levou o orçamento para pensar. Tudo cai no CRM, separado por loja.",
+    "A Its Time é uma IA de atendimento com CRM para óticas. Ela atende no WhatsApp, no site, no Instagram e no Messenger, a qualquer hora. Lê a receita, indica a armação pelo formato do rosto, monta o orçamento com a sua tabela, marca a visita e retoma quem levou o orçamento para pensar. Tudo cai no CRM, separado por loja.",
   message: OPTICS_MESSAGE,
   features: [],
   steps: [
@@ -91,6 +91,11 @@ export const opticsSolution: Solution = {
       question: "Minha equipe atende tudo à mão. Serve?",
       answer:
         "Serve. O funil se organiza lendo as conversas, mesmo sem a IA respondendo, e a lista de clientes parados aparece no painel. A IA pode entrar depois, canal por canal.",
+    },
+    {
+      question: "A receita e a selfie do cliente ficam protegidas? E a LGPD?",
+      answer:
+        "A receita pode ter dados de saúde e a selfie é um dado pessoal, por isso a ótica decide quando usá-las e quais vendedores veem cada loja. A Its Time trata esses dados só para prestar o serviço, como prevê a LGPD, e os fornecedores de IA não podem usá-los para treinar modelos. Os detalhes estão na Política de Privacidade.",
     },
     {
       question: "Quanto custa?",

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import type { CSSProperties } from "react";
 import { CrescerSection } from "@/components/CrescerSection";
 import { FeatureSection } from "@/components/FeatureSlides/FeatureSection";
@@ -49,15 +50,17 @@ const leftEvents = [
   },
 ] as const;
 
+// Only facts the site can back: 30% is the measured clinic result published on /clinicas (clinicResult), the other two
+// are what the product does (four channels, answers at any hour).
 const bottomMetrics = [
-  { value: "+2.8M", label: "Conversas automatizadas" },
-  { value: "+380K", label: "Reuniões agendadas" },
-  { value: "+97%", label: "Aumento de pipeline" },
+  { value: "30%", label: "Leads com horário marcado" },
+  { value: "4", label: "Canais no mesmo CRM" },
+  { value: "24h", label: "Atendimento todos os dias" },
 ] as const;
 
 const agents = [
   { name: "Agente Qualificador", icon: Target },
-  { name: "Agente Follow-up", icon: Workflow },
+  { name: "Agente de Retorno", icon: Workflow },
   { name: "Agente Nutrição", icon: Bot },
   { name: "Agente Reativação", icon: Sparkles },
 ] as const;
@@ -173,10 +176,11 @@ export function FullSite() {
             <span>Direção responde.</span>
           </h1>
 
+          {/* The "A Its Time é…" sentence is the one search engines and AI assistants quote; the 30% is clinicResult. */}
           <p className="hero-subtitle">
-            Agentes de IA que atendem, agendam e acompanham cada cliente no
-            WhatsApp, com tudo organizado no CRM. Para clínicas, óticas e todo
-            negócio que vende pela conversa.
+            A Its Time é a IA de atendimento com CRM para <Link href="/clinicas">clínicas</Link>,{" "}
+            <Link href="/oticas">óticas</Link> e quem vende pela conversa. Atende no WhatsApp a qualquer hora e marca o
+            horário: nas clínicas, em média 30% dos leads atendidos agendam.
           </p>
 
           <div className="hero-actions">

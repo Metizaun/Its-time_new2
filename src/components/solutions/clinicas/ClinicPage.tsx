@@ -330,10 +330,11 @@ function FinalCta() {
       <h2 id="cl-final-title">Veja a IA respondendo os pacientes da sua clínica.</h2>
       <p>
         Na demonstração, montamos a conversa com os procedimentos e as regras da sua clínica e mostramos a agenda e o CRM
-        funcionando. A mensagem no WhatsApp já vai pronta: é só completar e enviar.
+        funcionando. O valor depende do tamanho da clínica e dos canais e é apresentado nessa conversa. A mensagem no
+        WhatsApp já vai pronta: é só completar e enviar.
       </p>
       <a className="cl-button cl-button--light" {...cta()}>
-        Agendar demonstração pelo WhatsApp
+        Agendar demonstração para minha clínica
         <ArrowUpRight size={18} strokeWidth={2.2} aria-hidden="true" />
       </a>
     </section>

@@ -18,7 +18,7 @@ export const clinicSolution: Solution = {
   kicker: "IA PARA CLÍNICAS",
   title: "IA para clínicas: a pergunta das 22h vira consulta marcada.",
   lede:
-    "A Its Time atende os pacientes da sua clínica no WhatsApp, no Instagram e no site a qualquer hora: tira dúvidas com as respostas que você cadastrou, marca a consulta, lembra o horário e retoma o orçamento parado. A recepção recebe só o que precisa de uma pessoa, com o histórico.",
+    "A Its Time é uma IA de atendimento com CRM para clínicas. Ela atende os pacientes no WhatsApp, no Instagram e no site a qualquer hora: tira dúvidas com as respostas que você cadastrou, marca a consulta, lembra o horário e retoma o orçamento parado. A recepção recebe só o que precisa de uma pessoa, com o histórico.",
   message: CLINIC_MESSAGE,
   features: [
     {
@@ -120,6 +120,11 @@ export const clinicSolution: Solution = {
       question: "Preciso do WhatsApp oficial?",
       answer:
         "Sim. O número da clínica é conectado à API oficial da Meta, e o nosso tutorial mostra o passo a passo. Quem já usa o app WhatsApp Business também encontra lá o que muda.",
+    },
+    {
+      question: "Os dados dos pacientes ficam protegidos? E a LGPD?",
+      answer:
+        "A clínica continua dona dos dados e define como eles são usados; a Its Time trata as conversas só para prestar o serviço, como prevê a LGPD. Os fornecedores de IA não podem usar as conversas para treinar modelos, o acesso é controlado por usuário e a clínica pode pausar a IA e assumir a conversa a qualquer momento. Os detalhes estão na Política de Privacidade.",
     },
     {
       question: "Quanto custa?",
