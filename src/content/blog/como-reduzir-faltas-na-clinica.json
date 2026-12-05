@@ -14,11 +14,18 @@
     "url": "/"
   },
   "archetype": "guia-pratico",
-  "tags": ["clinicas", "agendamento", "lembrete", "whatsapp"],
-  "relatedSlugs": ["agendamento-com-ia", "follow-up-comercial-orcamento-parado-nao-e-processo"],
+  "tags": [
+    "clinicas",
+    "agendamento",
+    "lembrete",
+    "whatsapp"
+  ],
+  "relatedSlugs": [
+    "agendamento-com-ia",
+    "follow-up-comercial-orcamento-parado-nao-e-processo"
+  ],
   "art": "schedule",
   "takeaway": "A falta cai quando o lembrete vira conversa: o paciente confirma, ou remarca ali mesmo, e a vaga volta para a agenda em vez de ficar vazia.",
-  "editorialNote": "Texto produzido com apoio de IA e revisado pela equipe, a partir das fontes citadas e das funcionalidades do produto. Os estudos foram feitos em serviços públicos e hospitais; servem de referência, não de promessa de resultado para clínicas particulares.",
   "blocks": [
     {
       "type": "text",
