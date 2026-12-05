@@ -125,6 +125,21 @@ export function techArticle({ path, headline, description, section, dateModified
   };
 }
 
+/** FAQPage built from the same list the page renders, so the markup never says more than the visible FAQ. */
+export function faqPage(path: string, faq: { question: string; answer: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": `${new URL(path, SITE_URL).toString()}#faq`,
+    inLanguage: "pt-BR",
+    mainEntity: faq.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: { "@type": "Answer", text: item.answer },
+    })),
+  };
+}
+
 /** Dates in the content are plain days (2026-10-28); schema.org wants a time zone, so they are read as Brasília time. */
 export function isoDate(day: string) {
   return day.includes("T") ? day : `${day}T00:00:00-03:00`;
