@@ -5,7 +5,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { HeroLens } from "@/components/solutions/oticas/HeroLens";
 import { Journey } from "@/components/solutions/oticas/Journey";
 import { opticsAfterSale, opticsGuardrails, opticsSolution as page } from "@/lib/solutions/oticas";
-import { JsonLd, ORGANIZATION_ID, SITE_URL, breadcrumbList } from "@/lib/structured-data";
+import { JsonLd, ORGANIZATION_ID, SITE_URL, breadcrumbList, openGraphDefaults } from "@/lib/structured-data";
 import { whatsappLinkProps } from "@/lib/whatsapp";
 import "@/styles/oticas.css";
 
@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   description: page.metaDescription,
   alternates: { canonical: page.path },
   openGraph: {
+    ...openGraphDefaults,
     title: page.metaTitle,
     description: page.metaDescription,
     url: page.path,

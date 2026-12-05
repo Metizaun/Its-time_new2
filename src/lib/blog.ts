@@ -81,6 +81,8 @@ export type BlogPost = {
   slug: string;
   title: string;
   excerpt: string;
+  /** Texto só para buscadores (meta description), quando o resumo do card é curto demais para isso. */
+  metaDescription?: string;
   category: string;
   date: string;
   author: string;
@@ -293,6 +295,8 @@ export const posts: BlogPost[] = [
     title: "Da intenção ao horário marcado.",
     excerpt:
       "Conecte atendimento e agenda para tornar o agendamento uma continuação natural da conversa.",
+    metaDescription:
+      "Como levar o cliente da intenção ao horário marcado sem sair da conversa: entenda o pedido, conecte atendimento e agenda e prepare sua operação em três etapas.",
     category: "Atendimento com IA",
     date: "2026-10-15",
     author: "Equipe Its Time",

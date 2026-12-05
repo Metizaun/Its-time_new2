@@ -3,6 +3,16 @@ export const SITE_URL = "https://itstime.pro";
 export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
 
+/**
+ * A page that sets `openGraph` replaces the layout's whole object (Next merges metadata shallowly), so it loses the
+ * site name, the locale and the share image from app/opengraph-image.tsx. Pages spread this in to keep them.
+ */
+export const openGraphDefaults = {
+  siteName: "Its Time",
+  locale: "pt_BR",
+  images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Its Time" }],
+};
+
 export const organizationGraph = {
   "@context": "https://schema.org",
   "@graph": [
@@ -11,6 +21,23 @@ export const organizationGraph = {
       "@id": ORGANIZATION_ID,
       name: "Its Time",
       alternateName: "Its Time CRM",
+      // Registration, address and e-mail as printed in SiteFooter.
+      legalName: "ITS TIME TECH LTDA",
+      taxID: "68.427.775/0001-81",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "Av. Cristóvão Colombo, 2144, Sala 408, Andar 3",
+        addressLocality: "Porto Alegre",
+        addressRegion: "RS",
+        postalCode: "90560-001",
+        addressCountry: "BR",
+      },
+      contactPoint: {
+        "@type": "ContactPoint",
+        contactType: "sales",
+        email: "matheus@itstime.pro",
+        availableLanguage: "pt-BR",
+      },
       url: SITE_URL,
       logo: {
         "@type": "ImageObject",
@@ -58,6 +85,43 @@ export function breadcrumbList(crumbs: Crumb[]) {
       name: crumb.name,
       ...(crumb.path !== undefined && { item: new URL(crumb.path, SITE_URL).toString() }),
     })),
+  };
+}
+
+type TechArticleInput = {
+  path: string;
+  headline: string;
+  description: string;
+  /** The hub the page belongs to, for the breadcrumb (Documentação or Tutoriais). */
+  section: Crumb & { path: string };
+  /** Only a date the page shows to the reader. */
+  dateModified?: string;
+};
+
+/** Documentation and tutorial pages: a TechArticle by the company plus its breadcrumb trail. */
+export function techArticle({ path, headline, description, section, dateModified }: TechArticleInput) {
+  const url = new URL(path, SITE_URL).toString();
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": `${url}#article`,
+        headline,
+        description,
+        url,
+        mainEntityOfPage: url,
+        inLanguage: "pt-BR",
+        author: { "@id": ORGANIZATION_ID },
+        publisher: { "@id": ORGANIZATION_ID },
+        isPartOf: { "@id": WEBSITE_ID },
+        ...(dateModified && { dateModified: isoDate(dateModified) }),
+      },
+      {
+        ...breadcrumbList([{ name: "Início", path: "/" }, section, { name: headline }]),
+        "@context": undefined,
+      },
+    ],
   };
 }
 

@@ -10,6 +10,7 @@ import {
   SITE_URL,
   breadcrumbList,
   isoDate,
+  openGraphDefaults,
 } from "@/lib/structured-data";
 
 const TITLE_SUFFIX = " | Blog Its Time";
@@ -19,9 +20,12 @@ function pageTitle(title: string) {
   return title.length + TITLE_SUFFIX.length <= 60 ? `${title}${TITLE_SUFFIX}` : title;
 }
 
-/** Excerpts double as card text and can run past the ~160 characters a result snippet shows. */
+/**
+ * Excerpts double as card text and can run past the ~160 characters a result snippet shows. Up to 180 they ship whole
+ * (the search engine trims the snippet itself); longer ones are cut at a sentence, or at a word as a last resort.
+ */
 function metaDescription(text: string, max = 160) {
-  if (text.length <= max) return text;
+  if (text.length <= 180) return text;
   const sentences = text.match(/[^.!?]+[.!?]+/g) ?? [];
   let kept = "";
   for (const sentence of sentences) {
@@ -46,9 +50,10 @@ export async function generateMetadata({
   if (!post) notFound();
   return {
     title: pageTitle(post.title),
-    description: metaDescription(post.excerpt),
+    description: metaDescription(post.metaDescription ?? post.excerpt),
     alternates: { canonical: `/blog/${post.slug}` },
     openGraph: {
+      ...openGraphDefaults,
       title: post.title,
       description: post.excerpt,
       type: "article",
@@ -86,15 +91,18 @@ export default async function PostPage({
     description: post.excerpt,
     datePublished: isoDate(post.date),
     dateModified: isoDate(post.updated ?? post.date),
-    author: {
-      "@type": post.authorProfile?.kind ?? "Organization",
-      name: post.authorProfile?.name ?? post.author,
-      ...(authorUrl && { url: authorUrl }),
-      ...(post.authorProfile?.kind === "Person" && {
-        ...(post.authorProfile.role && { jobTitle: post.authorProfile.role }),
-        worksFor: { "@id": ORGANIZATION_ID },
-      }),
-    },
+    // A post signed by the team is the company itself: point at its single entity instead of declaring a new
+    // Organization on every post (search engines and AI assistants then see one Its Time, not five).
+    author:
+      post.authorProfile?.kind === "Person"
+        ? {
+            "@type": "Person",
+            name: post.authorProfile.name,
+            ...(authorUrl && { url: authorUrl }),
+            ...(post.authorProfile.role && { jobTitle: post.authorProfile.role }),
+            worksFor: { "@id": ORGANIZATION_ID },
+          }
+        : { "@id": ORGANIZATION_ID },
     publisher: { "@id": ORGANIZATION_ID },
     isPartOf: { "@id": WEBSITE_ID },
     mainEntityOfPage: postUrl,

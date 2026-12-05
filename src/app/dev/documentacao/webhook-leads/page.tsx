@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { JsonLd, techArticle } from "@/lib/structured-data";
 import Link from "next/link";
 import {
   ArrowLeft,
@@ -21,7 +22,7 @@ import { LeadSectionTracker } from "./LeadSectionTracker";
 
 export const metadata: Metadata = {
   title: "Webhook de leads · Documentação Its Time",
-  description: "Guia técnico para enviar leads do seu sistema ao CRM Its Time por webhook, com a origem e o contexto de cada contato.",
+  description: "Guia técnico para enviar leads do seu sistema ao CRM Its Time por webhook, com a origem e o contexto de cada contato, assinatura HMAC e retentativas seguras.",
   alternates: { canonical: "/dev/documentacao/webhook-leads" },
 };
 
@@ -141,6 +142,7 @@ function FlowCard({ icon: Icon, title, text }: { icon: typeof Webhook; title: st
 export default function LeadWebhookDocumentationPage() {
   return (
     <div className="min-h-screen bg-[var(--color-bg-base)] text-[var(--color-gray-900)] selection:bg-[var(--color-primary-50)]">
+      <JsonLd data={techArticle({ path: "/dev/documentacao/webhook-leads", headline: "Receba leads sem perder contexto", description: metadata.description as string, section: { name: "Documentação", path: "/dev/documentacao" } })} />
       <header className="sticky top-0 z-50 border-b border-[var(--border-default)] bg-[color:rgba(247,246,244,0.92)] backdrop-blur-md">
         <div className="mx-auto flex min-h-14 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
           <Link href="/" className="group inline-flex min-h-10 items-center gap-2 rounded-lg text-sm font-medium text-[var(--color-gray-600)] hover:text-[var(--color-gray-900)] focus-visible:shadow-focus focus-visible:outline-none">

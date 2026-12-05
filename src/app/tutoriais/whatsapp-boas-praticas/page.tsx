@@ -4,12 +4,14 @@ import { ArrowLeft, ArrowUpRight, CheckCircle2 } from "lucide-react";
 import type { ReactNode } from "react";
 import { DocumentationSidebar } from "../../dev/documentacao/DocumentationSidebar";
 import { SiteFooter } from "@/components/SiteFooter";
+import { JsonLd, openGraphDefaults, techArticle } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
   title: "Boas práticas no WhatsApp · Tutoriais Its Time",
   description: "Guia para clientes Its Time: autorização, descadastro, janela de 24 horas, templates e atendimento responsável, com fontes oficiais da Meta.",
   alternates: { canonical: "/tutoriais/whatsapp-boas-praticas" },
   openGraph: {
+    ...openGraphDefaults,
     title: "Boas práticas no WhatsApp · Its Time",
     description: "Oriente sua equipe para uma comunicação útil e responsável no WhatsApp Business.",
     url: "/tutoriais/whatsapp-boas-praticas",
@@ -29,12 +31,12 @@ const sections = [
 ] as const;
 
 const sources = {
-  policy: "https://business.whatsapp.com/policy",
-  pricing: "https://business.whatsapp.com/products/platform-pricing",
+  policy: "https://whatsappbusiness.com/pt-br/policy/",
+  pricing: "https://whatsappbusiness.com/pt-br/products/platform-pricing/",
   marketing: "https://whatsappbusiness.com/products/conversation-categories/marketing/",
   utility: "https://whatsappbusiness.com/products/conversation-categories/utility/",
   quality: "https://whatsappbusiness.com/wp-content/uploads/2026/04/Best-Practices-for-Marketing-Messages-on-WhatsApp-.pdf",
-  guidelines: "https://www.whatsapp.com/legal/messaging-guidelines",
+  guidelines: "https://www.whatsapp.com/legal/messaging-guidelines/",
 };
 
 const linkClass = "rounded-sm font-semibold text-[var(--color-primary-700)] underline underline-offset-4 hover:text-[var(--color-gray-900)] focus-visible:shadow-focus";
@@ -60,6 +62,7 @@ function Example({ title, children }: { title: string; children: ReactNode }) {
 
 export default function WhatsAppBestPracticesPage() {
   return <div className="min-h-screen bg-[var(--color-bg-base)] text-[var(--color-gray-900)] selection:bg-[var(--color-primary-50)]">
+      <JsonLd data={techArticle({ path: "/tutoriais/whatsapp-boas-praticas", headline: "Boas práticas no WhatsApp", description: metadata.description as string, section: { name: "Tutoriais", path: "/tutoriais" }, dateModified: "2026-10-29" })} />
     <header className="sticky top-0 z-50 border-b border-[var(--border-default)] bg-[var(--color-surface-overlay)] backdrop-blur-md">
       <div className="mx-auto flex min-h-14 max-w-7xl flex-wrap items-center justify-between gap-x-4 px-4 sm:px-6 lg:px-8">
         <Link href="/" className="inline-flex min-h-10 items-center gap-2 rounded-lg text-sm font-medium text-[var(--color-gray-600)] hover:text-[var(--color-gray-900)] focus-visible:shadow-focus"><ArrowLeft className="h-4 w-4" aria-hidden="true" />Voltar ao site</Link>

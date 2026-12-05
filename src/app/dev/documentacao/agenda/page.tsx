@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { JsonLd, techArticle } from "@/lib/structured-data";
 import Link from "next/link";
 import { DocumentationSidebar } from "../DocumentationSidebar";
 import { ArrowLeft, Braces, CheckCircle2, ExternalLink, KeyRound, RefreshCw, Webhook } from "lucide-react";
@@ -10,7 +11,7 @@ import { SwaggerExplorer } from "./SwaggerExplorer";
 
 export const metadata: Metadata = {
   title: "Agenda Universal · Documentação Its Time",
-  description: "Guia técnico para integrar sistemas parceiros à Agenda Universal do Its Time por webhooks.",
+  description: "Guia técnico para integrar sistemas parceiros à Agenda Universal do Its Time por webhooks: credenciais, autenticação HMAC, eventos, retentativas e Swagger.",
   alternates: { canonical: "/dev/documentacao/agenda" },
 };
 
@@ -228,6 +229,7 @@ function DocSection({ id, children }: { id: string; children: ReactNode }) {
 export default function AgendaDocumentationPage() {
   return (
     <div className="min-h-screen bg-[var(--color-bg-base)] text-[var(--color-gray-900)] selection:bg-[var(--color-primary-50)]">
+      <JsonLd data={techArticle({ path: "/dev/documentacao/agenda", headline: "Integre a agenda por webhooks", description: metadata.description as string, section: { name: "Documentação", path: "/dev/documentacao" } })} />
       <header className="sticky top-0 z-50 border-b border-[var(--border-default)] bg-[color:rgba(247,246,244,0.92)] backdrop-blur-md">
         <div className="mx-auto flex min-h-14 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
           <Link href="/" className="group inline-flex min-h-10 items-center gap-2 rounded-lg text-sm font-medium text-[var(--color-gray-600)] hover:text-[var(--color-gray-900)] focus-visible:shadow-focus focus-visible:outline-none"><ArrowLeft className="h-4 w-4 transition-transform group-hover:-translate-x-0.5" aria-hidden="true" />Voltar ao site</Link>

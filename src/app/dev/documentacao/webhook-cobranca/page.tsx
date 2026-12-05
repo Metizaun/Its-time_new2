@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { JsonLd, techArticle } from "@/lib/structured-data";
 import Link from "next/link";
 import { DocumentationSidebar } from "../DocumentationSidebar";
 import { ArrowLeft, Braces, CheckCircle2, KeyRound, ShieldCheck, Terminal } from "lucide-react";
@@ -7,7 +8,7 @@ import { CopyButton } from "./CopyButton";
 
 export const metadata: Metadata = {
   title: "Webhook de cobrança · Documentação Its Time",
-  description: "Guia para integrar seu sistema financeiro à cobrança da Its Time por webhook.",
+  description: "Guia para integrar seu sistema financeiro à cobrança da Its Time por webhook: autenticação HMAC, payload, exemplos em cURL, Python e Java e retentativas.",
   alternates: { canonical: "/dev/documentacao/webhook-cobranca" },
 };
 
@@ -248,6 +249,7 @@ function DocSection({ id, children }: { id: string; children: ReactNode }) {
 
 export default function WebhookCobrancaPage() {
   return <div className="min-h-screen bg-[var(--color-bg-base)] text-[var(--color-gray-900)] selection:bg-[var(--color-primary-50)]">
+      <JsonLd data={techArticle({ path: "/dev/documentacao/webhook-cobranca", headline: "Integração de cobrança via webhook", description: metadata.description as string, section: { name: "Documentação", path: "/dev/documentacao" } })} />
     <header className="sticky top-0 z-50 border-b border-[var(--border-default)] bg-[color:rgba(247,246,244,0.92)] backdrop-blur-md"><div className="mx-auto flex min-h-14 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8"><Link href="/" className="group inline-flex min-h-10 items-center gap-2 rounded-lg text-sm font-medium text-[var(--color-gray-600)] hover:text-[var(--color-gray-900)] focus-visible:shadow-focus focus-visible:outline-none"><ArrowLeft className="h-4 w-4 transition-transform group-hover:-translate-x-0.5" aria-hidden="true" />Voltar ao site</Link><span className="font-mono text-sm font-bold tracking-wider">ITS TIME <span className="text-[var(--color-primary-600)]">/ DEV</span></span></div></header>
     <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
       <section className="relative overflow-hidden rounded-3xl border border-[var(--border-default)] bg-[var(--color-surface-1)] p-6 shadow-sm sm:p-10 lg:p-14"><div className="absolute inset-x-0 top-0 h-1 bg-[var(--color-primary-500)]" aria-hidden="true" /><div className="max-w-4xl"><p className="font-mono text-xs font-semibold uppercase tracking-widest text-[var(--color-primary-600)]">Documentação · API v1</p><h1 className="mt-4 max-w-3xl font-[family-name:var(--font-display)] text-4xl font-bold leading-[1.04] tracking-tight sm:text-6xl">Integração de cobrança via webhook</h1><p className="mt-5 max-w-2xl text-base leading-7 text-[var(--color-gray-600)] sm:text-lg">Envie títulos financeiros do seu sistema para a Its Time. Este guia mostra o processo completo, da assinatura à primeira resposta.</p><div className="mt-7 flex flex-wrap gap-3 font-mono text-xs uppercase tracking-wider text-[var(--color-gray-600)]"><span className="rounded-full border border-[var(--border-default)] bg-[var(--color-surface-2)] px-3 py-2">POST</span><span className="rounded-full border border-[var(--border-default)] bg-[var(--color-surface-2)] px-3 py-2">JSON</span><span className="rounded-full border border-[var(--border-default)] bg-[var(--color-surface-2)] px-3 py-2">HMAC-SHA256</span></div></div></section>

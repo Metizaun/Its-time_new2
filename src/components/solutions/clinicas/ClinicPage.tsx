@@ -122,7 +122,8 @@ function Journey() {
 
       <div className="cl-journey-grid">
         <ol className="cl-steps">
-          <span className="cl-steps-rail" data-journey-progress aria-hidden="true" />
+          {/* An <ol> may only hold <li>; the rail is absolutely positioned and hidden from assistive tech. */}
+          <li className="cl-steps-rail" data-journey-progress aria-hidden="true" />
           {clinicJourney.map((step, index) => (
             <li key={step.id} className="cl-step" data-journey-step id={`jornada-${step.id}`}>
               <p className="cl-step-time">

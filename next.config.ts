@@ -60,6 +60,11 @@ const nextConfig: NextConfig = {
         headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }],
       },
       {
+        // Editorial illustrations are not hashed either; same day-long cache as /assets.
+        source: "/blog/editorial/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }],
+      },
+      {
         // Blog covers carry a content hash in the name (cover-<hash>.webp), so they never change in place.
         source: "/blog/:slug/:file(cover-[0-9a-f]+\\.webp)",
         headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],

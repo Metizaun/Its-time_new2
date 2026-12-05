@@ -2,39 +2,42 @@
 
 > Its Time CRM: atendimento com IA, CRM e automações para conectar conversas, organizar a operação comercial e gerar novas oportunidades de negócio. A IA atende por WhatsApp, site, Instagram e Messenger, registra cada informação no CRM, agenda, faz o acompanhamento de orçamentos e encaminha para a equipe quando precisa. Atende principalmente clínicas e óticas, e serve a qualquer negócio que vende pela conversa. Site em português do Brasil.
 
-Empresa: ITS TIME TECH LTDA, CNPJ 68.427.775/0001-81, Porto Alegre/RS, Brasil. Contato comercial pelo WhatsApp indicado em https://itstime.pro.
+Empresa: ITS TIME TECH LTDA, CNPJ 68.427.775/0001-81, Av. Cristóvão Colombo, 2144, Sala 408, Floresta, Porto Alegre/RS, CEP 90560-001, Brasil. Contato comercial pelo WhatsApp indicado em https://itstime.pro e pelo e-mail matheus@itstime.pro. Instagram: https://www.instagram.com/itstime_pro/.
+
+Nome da marca: "Its Time" (o produto é o "Its Time CRM").
 
 ## Produto
 
 - [Página inicial](https://itstime.pro/): o que o Its Time CRM faz, com a demonstração de cada etapa do atendimento
-- [Para clínicas](https://itstime.pro/clinicas): atendimento, agendamento e acompanhamento de pacientes com IA
-- [Para óticas](https://itstime.pro/oticas): da pergunta de preço ao orçamento, receita, armação e várias lojas
-- [Novidades](https://itstime.pro/updates): notas de versão do CRM
+- [Para clínicas](https://itstime.pro/clinicas): atendimento, agendamento e acompanhamento de pacientes com IA no WhatsApp, Instagram e site; inclui o resultado medido de agendamento publicado na página
+- [Para óticas](https://itstime.pro/oticas): da pergunta de preço ao orçamento, leitura de receita, indicação de armação, agendamento de visita e operação com várias lojas
+- [Novidades](https://itstime.pro/updates): notas de versão do CRM (novo visual, Dashboard, Chat, Agenda por unidade, Pipeline, IA no site)
 
 ## Blog
 
 - [Blog Its Time](https://itstime.pro/blog): artigos sobre atendimento, vendas e uso de IA
-- [IA de atendimento para óticas: guia completo](https://itstime.pro/blog/ia-de-atendimento-para-oticas)
-- [Black Friday para óticas: oferta, atendimento e retomada](https://itstime.pro/blog/black-friday-para-oticas)
-- [Follow-up comercial: orçamento parado não é processo](https://itstime.pro/blog/follow-up-comercial-orcamento-parado-nao-e-processo)
-- [Agendamento com IA](https://itstime.pro/blog/agendamento-com-ia)
+- [IA de atendimento para óticas: guia completo](https://itstime.pro/blog/ia-de-atendimento-para-oticas): o que a IA resolve na ótica, do preço ao orçamento, fora do horário, em vários canais e lojas, e o que medir toda semana
+- [Black Friday para óticas: oferta, atendimento e retomada](https://itstime.pro/blog/black-friday-para-oticas): o que medir, como montar a oferta pelo estoque, o que a equipe pode prometer e como retomar orçamentos
+- [Follow-up comercial: orçamento parado não é processo](https://itstime.pro/blog/follow-up-comercial-orcamento-parado-nao-e-processo): como transformar o follow-up de orçamentos em regra, com lembrete em 2 horas e reforço em 4
+- [Agendamento com IA](https://itstime.pro/blog/agendamento-com-ia): como levar o cliente da intenção ao horário marcado sem sair da conversa
+- [Como conduzir uma conversa do primeiro contato ao encaminhamento](https://itstime.pro/blog/como-transformar-conversas-em-vendas): o que registrar no CRM, qual próximo passo oferecer e quando passar o atendimento para a equipe
 
 ## Tutoriais
 
 - [Tutoriais](https://itstime.pro/tutoriais): guias para quem usa o CRM
-- [Conectar o WhatsApp oficial](https://itstime.pro/tutoriais/whatsapp-oficial)
-- [Boas práticas no WhatsApp](https://itstime.pro/tutoriais/whatsapp-boas-praticas)
+- [Conectar o WhatsApp oficial](https://itstime.pro/tutoriais/whatsapp-oficial): passo a passo para ligar o número da empresa à API oficial da Meta pelo Its Time CRM
+- [Boas práticas no WhatsApp](https://itstime.pro/tutoriais/whatsapp-boas-praticas): autorização, descadastro, janela de 24 horas, categorias de template e atendimento responsável, com fontes oficiais da Meta
 
 ## Documentação para desenvolvedores
 
-- [Documentação](https://itstime.pro/dev/documentacao): integrações por webhook
-- [Agenda Universal](https://itstime.pro/dev/documentacao/agenda)
-- [Webhook de leads](https://itstime.pro/dev/documentacao/webhook-leads)
-- [Webhook de cobrança](https://itstime.pro/dev/documentacao/webhook-cobranca)
-- [Jornadas RB](https://itstime.pro/dev/documentacao/jornadas-rb)
+- [Documentação](https://itstime.pro/dev/documentacao): integrações por webhook com o Its Time
+- [Agenda Universal](https://itstime.pro/dev/documentacao/agenda): integrar sistemas de agenda parceiros por webhooks, com autenticação HMAC e retentativas
+- [Webhook de leads](https://itstime.pro/dev/documentacao/webhook-leads): enviar leads ao CRM com origem e contexto de cada contato
+- [Webhook de cobrança](https://itstime.pro/dev/documentacao/webhook-cobranca): integrar o sistema financeiro à cobrança da Its Time, com exemplos em cURL, Python e Java
+- [Jornadas RB](https://itstime.pro/dev/documentacao/jornadas-rb): contrato das jornadas Registro Base (pedidos, receitas oftalmológicas, consentimento e aniversários)
 
 ## Institucional
 
-- [Política de privacidade](https://itstime.pro/politica-de-privacidade)
-- [Termos de uso](https://itstime.pro/termos-de-uso)
-- [Exclusão de dados](https://itstime.pro/exclusao-de-dados)
+- [Política de privacidade](https://itstime.pro/politica-de-privacidade): como a Its Time trata dados pessoais, bases legais e direitos do titular, inclusive no WhatsApp e na IA
+- [Termos de Serviço](https://itstime.pro/termos-de-uso): regras de contratação e uso da plataforma
+- [Exclusão de dados](https://itstime.pro/exclusao-de-dados): como pedir a exclusão de dados pessoais e acompanhar o pedido

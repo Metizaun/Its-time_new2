@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { JsonLd, techArticle } from "@/lib/structured-data";
 import Link from "next/link";
 import { ArrowLeft, CheckCircle2 } from "lucide-react";
 import type { ReactNode } from "react";
@@ -116,6 +117,7 @@ function Section({ id, title, children }: { id: string; title: string; children:
 
 export default function RbJourneysDocumentationPage() {
   return <div className="min-h-screen bg-[var(--color-bg-base)] text-[var(--color-gray-900)] selection:bg-[var(--color-primary-50)]">
+      <JsonLd data={techArticle({ path: "/dev/documentacao/jornadas-rb", headline: "Jornadas RB", description: metadata.description as string, section: { name: "Documentação", path: "/dev/documentacao" } })} />
     <header className="sticky top-0 z-50 border-b border-[var(--border-default)] bg-[var(--color-surface-overlay)] backdrop-blur-md">
       <div className="mx-auto flex min-h-14 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         <Link href="/" className="inline-flex min-h-10 items-center gap-2 rounded-lg text-sm font-medium text-[var(--color-gray-600)] hover:text-[var(--color-gray-900)] focus-visible:shadow-focus focus-visible:outline-none"><ArrowLeft className="h-4 w-4" aria-hidden="true" />Voltar ao site</Link>

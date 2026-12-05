@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { SiteFooter } from "@/components/SiteFooter";
 import { ClinicPage } from "@/components/solutions/clinicas/ClinicPage";
 import { clinicSolution } from "@/lib/solutions/clinicas";
-import { JsonLd, ORGANIZATION_ID, SITE_URL, breadcrumbList } from "@/lib/structured-data";
+import { JsonLd, ORGANIZATION_ID, SITE_URL, breadcrumbList, openGraphDefaults } from "@/lib/structured-data";
 import "../../styles/clinicas.css";
 
 export const metadata: Metadata = {
@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   description: clinicSolution.metaDescription,
   alternates: { canonical: clinicSolution.path },
   openGraph: {
+    ...openGraphDefaults,
     title: clinicSolution.metaTitle,
     description: clinicSolution.metaDescription,
     url: clinicSolution.path,

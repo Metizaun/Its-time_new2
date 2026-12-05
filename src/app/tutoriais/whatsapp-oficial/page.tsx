@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { JsonLd, techArticle } from "@/lib/structured-data";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, CheckCircle2 } from "lucide-react";
@@ -9,7 +10,7 @@ import { MetaWindowSteps } from "./MetaWindowSteps";
 export const metadata: Metadata = {
   title: "Conectar o WhatsApp oficial · Tutoriais Its Time",
   description:
-    "Passo a passo para conectar o número da sua empresa ao WhatsApp oficial da Meta pelo Its Time CRM.",
+    "Conecte o número da empresa ao WhatsApp oficial da Meta pelo Its Time CRM: passo a passo, quem já usa o WhatsApp Business e o que fazer se algo der errado.",
   alternates: { canonical: "/tutoriais/whatsapp-oficial" },
 };
 
@@ -67,6 +68,7 @@ function Section({ id, title, children }: { id: string; title: string; children:
 
 export default function OfficialWhatsAppTutorialPage() {
   return <div className="min-h-screen bg-[var(--color-bg-base)] text-[var(--color-gray-900)] selection:bg-[var(--color-primary-50)]">
+      <JsonLd data={techArticle({ path: "/tutoriais/whatsapp-oficial", headline: "Conectar o WhatsApp oficial", description: metadata.description as string, section: { name: "Tutoriais", path: "/tutoriais" } })} />
     <header className="sticky top-0 z-50 border-b border-[var(--border-default)] bg-[var(--color-surface-overlay)] backdrop-blur-md">
       <div className="mx-auto flex min-h-14 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         <Link href="/" className="inline-flex min-h-10 items-center gap-2 rounded-lg text-sm font-medium text-[var(--color-gray-600)] hover:text-[var(--color-gray-900)] focus-visible:shadow-focus focus-visible:outline-none"><ArrowLeft className="h-4 w-4" aria-hidden="true" />Voltar ao site</Link>
