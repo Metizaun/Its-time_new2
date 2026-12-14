@@ -115,6 +115,8 @@ export function techArticle({ path, headline, description, section, dateModified
         author: { "@id": ORGANIZATION_ID },
         publisher: { "@id": ORGANIZATION_ID },
         isPartOf: { "@id": WEBSITE_ID },
+        // Same share image the page sends to social networks (app/opengraph-image.tsx).
+        image: new URL("/opengraph-image", SITE_URL).toString(),
         ...(dateModified && { dateModified: isoDate(dateModified) }),
       },
       {

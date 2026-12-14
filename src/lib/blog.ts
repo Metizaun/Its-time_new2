@@ -108,6 +108,8 @@ export const posts: BlogPost[] = [
     title: "Como conduzir uma conversa do primeiro contato ao encaminhamento",
     excerpt:
       "Defina o que registrar no CRM, qual próximo passo oferecer e quando passar o atendimento para a equipe. Veja uma estrutura de jornada para aplicar na sua operação.",
+    metaDescription:
+      "Defina o que registrar no CRM, qual próximo passo oferecer e quando passar o atendimento para a equipe: uma jornada para aplicar na sua operação.",
     category: "Estratégia comercial",
     date: "2026-10-15",
     author: "Equipe Its Time",
